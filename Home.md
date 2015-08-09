@@ -8,6 +8,7 @@ On August 24th I (@mro) will
   - https://github.com/mro/piccolo2d.net to https://github.com/piccolo2d/piccolo2d.net
   - https://github.com/mro/pocketpiccolo2d.net to https://github.com/piccolo2d/pocketpiccolo2d.net
 - edit http://piccolo2d.mro.name/community.html to match the new situation
+- make piccolo2d.mro.name a https://help.github.com/articles/about-custom-domains-for-github-pages-sites/
 
 -----------------
 -----------------
