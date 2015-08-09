@@ -1,4 +1,5 @@
 http://google-opensource.blogspot.de/2015/03/farewell-to-google-code.html
+https://code.google.com/p/support-tools/wiki/MigratingToGitHub
 
 # Todos
 
@@ -43,4 +44,5 @@ https://help.github.com/articles/importing-from-subversion/
 
 ## Issue tracker content
 
+https://code.google.com/p/support-tools/wiki/IssueExporterTool
 ...
